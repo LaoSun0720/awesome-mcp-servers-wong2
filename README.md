@@ -44,6 +44,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[AgentQL](https://github.com/tinyfish-io/agentql-mcp)** - Enable AI agents to get structured data from unstructured web with [AgentQL](https://www.agentql.com/).
 - **[AgentRPC](https://github.com/agentrpc/agentrpc)** - Connect to any function, any language, across network boundaries using [AgentRPC](https://www.agentrpc.com/).
 - **[Agile Luminary](https://github.com/AgileLuminary/mcp-agile-luminary)** - Simpler Project Management - send [Agile Luminary](https://agileluminary.com) stories straight to your IDE
+- **[AIBuy](https://github.com/LaoSun0720/aibuy-mcp-client)** - Official MCP server for [AIBuy](https://aibuy.top) (remote Streamable HTTP via https://mcp.aibuy.top/v1 with OAuth 2.1 + PKCE and zero-auth local FastMCP stdio) providing real-time AI subscription price comparison, upstream API relay benchmarks, 480+ AI tools search, and anti-scam verification.
 - **[Aiven](https://github.com/Aiven-Open/mcp-aiven)** - Navigate your [Aiven projects](https://go.aiven.io/mcp-server) and interact with the PostgreSQL®, Apache Kafka®, ClickHouse® and OpenSearch® services
 - **[ALAPI](https://github.com/ALAPI-SDK/mcp-alapi-cn)** - ALAPI MCP Tools,Call hundreds of API interfaces via MCP
 - **[Alby Bitcoin Payments MCP](https://github.com/getAlby/mcp/)** - Connect any bitcoin lightning wallet to agents to send and receive payments instantly at low cost.
